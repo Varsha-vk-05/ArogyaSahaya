@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "324633587456",
+    "project_id": "arogya-sahaya-e21bc",
+    "storage_bucket": "arogya-sahaya-e21bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324633587456:android:d1b17d585b87c08ca10de5",
+        "android_client_info": {
+          "package_name": "com.example.arogyasahaya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3Hl6s3y21_gSWQeGZ4HKGuqyxoSo-rc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

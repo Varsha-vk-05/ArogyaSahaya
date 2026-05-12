@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Using the app logo as the foreground for the adaptive icon -->
+    <group android:translateX="14" android:translateY="14">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M0,0h80v80h-80z" />
+        <!-- This is a placeholder path to represent the logo in vector format -->
+        <!-- In a real scenario, you would convert your PNG to SVG/VectorDrawable -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M40,10 L70,40 L40,70 L10,40 Z" />
+        <path
+            android:fillColor="#FF0000"
+            android:pathData="M35,40 L45,40 M40,35 L40,45"
+            android:strokeWidth="5"
+            android:strokeColor="#FF0000"
+            android:strokeLineCap="round"/>
+    </group>
+</vector>
